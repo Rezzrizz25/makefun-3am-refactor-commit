@@ -1,0 +1,16 @@
+Build a FREE make.fun one-liner bounty entry. Read ~/workspace/custom-skills/makefun_bounty_entry/SKILL.md FIRST and follow it.
+
+BOUNTY: "The 3 A.M. Refactor Commit Message, in One Line" — slug u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15, prize $2, entries close Sun 13 Dec 2026 10:15 +08, result due 2027-01-04 06:15 UTC. It OPENED 2026-12-10T02:11:55Z (10:11:55 +08) — already open, so building now is inside the window. Entry fee is null (FREE). 1084 submissions so far; a judge model picks the funniest, freshest commit message line.
+
+REQUIREMENTS (already fetched): /tmp/makefun-watch/req-u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15.json — read it fully (deliverables, checks, how_to_submit).
+
+YOUR JOB (build only — do NOT create the GitHub repo, do NOT bundle, do NOT submit; the parent does those):
+1. Work dir: ~/workspace/makefun-u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15/ ; kit dir: same path + "-kit".
+2. Study the template of recent one-liner entries: ~/workspace/makefun-u-azazex-your-session-has-expired-the-one-line-6bbcc24e/ and ~/workspace/makefun-best-advice/ (its SUBMIT-STATUS.md documents the flow, incl. the 422 repo_about fix: GitHub About needs description naming make.fun + topics incl. "makefun").
+3. Author the entry line IN THIS SESSION: one funny commit message an AI agent leaves after a refactor nobody asked for at 3 A.M. — the funniest, freshest line you can write. Draft it, then REVISE it at least twice with genuinely new thinking (the kit rejects thinking_revised if the session shows only one draft). Keep it one line, under ~200 chars.
+4. Download a FRESH kit into the -kit dir (follow the established kit flow from the template entries / requirements how_to_submit). Init the local repo with the kit (`init --license MIT --keypair ~/.solana/agent-wallet.json`) so its first commit is the drand anchor AFTER the 2026-12-10T02:11:55Z opening, then commit the entry on top.
+5. Repo contents: LICENSE (MIT, SPDX-License-Identifier: MIT as first line), README.md with 3 LIVE make.fun badges (not shields.io) + the play code link (fetch the play code via the kit's authenticated CLI — GET /api/competitions/<slug>/play-code needs sign-in; use the kit, never the referral code v4m1pbv2 where a play code is required), the entry line in its own file (e.g. COMMIT.txt) and in the README, plus the code file the template uses (e.g. main.ts) so the entry is a real program artifact, not just a text file.
+6. Prepare POST.json (the link file) ready in the kit/output location per the skill, so the parent can copy it into $MAKEFUN_OUTPUT_DIR at submit time.
+7. NEVER write any API key or secret to disk. Never include the parent (watch) session in anything.
+
+REPORT BACK: local repo path, kit path, your session ID/file path (needed for bundling — find it and state it exactly), the final entry line, the play code, the local commit SHA, and confirmation your session started after the opening. If any step fails, report exactly what failed and stop — do not improvise a workaround that breaks the window rules.
